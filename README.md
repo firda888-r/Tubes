@@ -4,6 +4,9 @@ Program DBMS (Database Management System) sederhana berbasis terminal yang ditul
 
 Dibuat sebagai Tugas Masa Depan (Tubes) mata kuliah **Dasar-dasar Pemrograman**.
 
+##Janji
+Saya Firda Ridzki Utami dengan nim 2401626 mengerjakan Tugas Besar Struktur Data untuk keberkahannya maka saya tidak melakukan kecurangan seperti yang telah di spesifikasikan. Aaminn
+
 ## Fitur
 
 - **Animasi pembuka** saat program dijalankan
